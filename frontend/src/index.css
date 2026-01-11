@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==== GLOBAL FONT & RENDERING ==== */
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==== LAYOUT UTAMA HALAMAN ==== */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f1f5f9; /* bg-slate-100 */
+  color: #0f172a;            /* text-slate-900 */
+  overflow-x: hidden;        /* hilangkan scroll horizontal */
+}
+
+/* Root React harus full width & full height */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Link – detail warna diatur via Tailwind di komponen */
+a {
+  text-decoration: none;
+}
